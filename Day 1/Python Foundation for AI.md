@@ -1,0 +1,1 @@
+Today's Goal : Understand How Python Works And Write Your First AI Related Logic
